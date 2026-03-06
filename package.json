@@ -1,0 +1,11 @@
+{
+  "name": "todo-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "To-Do List App - MERN Stack",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  }
+}
